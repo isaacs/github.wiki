@@ -1,3 +1,3 @@
 # Feature Requests
 
-[User Profile](userprofile)
+[User Profile](user-profile)
