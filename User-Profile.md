@@ -1,4 +1,4 @@
-# User Profile
+# User Profile Feature Requests
 ## Features
 
 ### Follow
